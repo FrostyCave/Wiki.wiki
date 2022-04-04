@@ -1,4 +1,4 @@
-### Målpind : [Se målpind](https://github.com/FrostyCave/Wiki/wiki/Se-m%C3%A5lpind)
+### Målpind : [Se målpind](https://github.com/FrostyCave/Wiki/wiki/M%C3%A5lepinde)
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
 <img width="788" alt="1" src="https://user-images.githubusercontent.com/95409965/161489063-fe0008f3-f5f3-41c9-9925-86483ae6bdb5.png">
 <img width="708" alt="2" src="https://user-images.githubusercontent.com/95409965/161489177-eff781c7-8b0d-4ba7-8ced-9cb76cbce3d1.PNG">
