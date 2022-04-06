@@ -1,1 +1,1 @@
-burndown chart.
+[Burndown chart](https://github.com/FrostyCave/Wiki/projects/1?add_cards_query=is%3Aopen)
